@@ -1,0 +1,12 @@
+transaction_id,category,amount,description,is_imputed
+CLB-101,events,1200.0,Workshop banner printing,False
+CLB-102,events,300.0,Guest speaker refreshments,False
+CLB-103,travel,550.0,Inter-college hackathon cab,False
+CLB-104,supplies,450.0,Soldering kits and wires,False
+CLB-105,supplies,250.0,Chart paper and markers,False
+CLB-106,events,1500.0,Auditorium sound rental,False
+CLB-107,travel,500.0,Faculty coordinator transit,True
+CLB-108,travel,400.0,Courier and logistics,False
+CLB-109,events,300.0,Volunteer snacks,False
+CLB-110,supplies,600.0,Arduino starter boards,False
+CLB-111,events,850.0,Certificate printing,False

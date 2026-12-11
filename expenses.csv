@@ -1,0 +1,13 @@
+transaction_id,category,amount,description
+CLB-101,events,1200,Workshop banner printing
+CLB-102,events,300,Guest speaker refreshments
+CLB-103,travel,550,Inter-college hackathon cab
+CLB-104,supplies,450,Soldering kits and wires
+CLB-104,supplies,450,Soldering kits and wires
+CLB-105,supplies,250,Chart paper and markers
+CLB-106,events,1500,Auditorium sound rental
+CLB-107,travel,,Faculty coordinator transit
+CLB-108,travel,400,Courier and logistics
+CLB-109,events,300,Volunteer snacks
+CLB-110,supplies,600,Arduino starter boards
+CLB-111,events,850,Certificate printing
